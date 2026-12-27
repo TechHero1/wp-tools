@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         FEMNSS Bubble
-// @version      2026-10-07
+// @version      2026-12-27
 // @description  FEMNSS Bubble
 // @author       Far Eastern Magic Napping Society of Summer
 // @icon         https://techhero1.github.io/wp-tools/scripts/icon.png
@@ -253,7 +253,7 @@ var hq_first_load = false;
           right: '20px',
           padding: '8px 10px',
           zIndex: 2147483647,
-          cursor: 'move',
+          cursor: 'var(--cursor-move)',
           minWidth: '160px'
         });
 
